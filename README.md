@@ -42,7 +42,7 @@
 
 <div align="center">
 
-  [![Trophy](https://github-profile-trophy.vercel.app/?username=EmreBHCC&theme=algolia&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+  [![Trophy](./assets/trophy.svg)](https://github.com/ryo-ma/github-profile-trophy)
 
   <img src="https://github-readme-stats.shion.dev/api?username=EmreBHCC&theme=algolia&hide_border=false&include_all_commits=true&count_private=true" alt="EmreBHCC GitHub Stats" /><br/>
   
